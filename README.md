@@ -229,4 +229,6 @@ This project is for educational purposes only. See [LICENSE](./LICENSE) for deta
 
 ---
 
+Scan me
+
 **Remember**: This application is intentionally vulnerable. Use only for security training in isolated environments.
